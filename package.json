@@ -1,0 +1,17 @@
+{
+  "name": "frio-clonex",
+  "version": "1.0.0",
+  "description": "Frio CloneX - bot de clonagem de servidores do Discord (Supabase + Discloud)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "discord.js": "^14.16.3",
+    "libsodium-wrappers": "^0.7.15"
+  },
+  "optionalDependencies": {
+    "@napi-rs/canvas": "^0.1.60"
+  }
+}
